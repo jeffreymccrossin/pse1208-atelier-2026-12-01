@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="group" aria-labelledby="title desc">
+<title id="title">Structure d’ensemble : les dix composantes de Gendreau</title>
+<desc id="desc">Redessin de Renou (2005), figure 11, p. 166. Axe : sujets ou référents, objectifs, agents d’éducation. Sept satellites : temps, espace, contenu ou programme, moyens de mise en interaction, code et procédures, système de responsabilité, système d’évaluation et de reconnaissance. Vue complète du modèle.</desc>
+<metadata>{&quot;emphasis&quot;: &quot;complet&quot;, &quot;source&quot;: {&quot;adaptation&quot;: &quot;Redessin pédagogique : disposition élargie et libellés répartis pour la lisibilité. Les traits représentent des liens d’interinfluence, sans causalité directionnelle ni prétention à reproduire chaque croisement du scan.&quot;, &quot;author&quot;: &quot;Renou, Marcel&quot;, &quot;conceptual_reference&quot;: &quot;Renou (2005), p. 167–173 et 180–185&quot;, &quot;figure&quot;: 11, &quot;model_credit&quot;: &quot;Gendreau (1978), adapté par Renou&quot;, &quot;printed_page&quot;: 166, &quot;reference_image&quot;: &quot;renou_figure11_p166.png&quot;, &quot;year&quot;: 2005}}</metadata>
+<g fill="none" stroke="#8c9eac" stroke-width="1.7">
+<ellipse cx="600" cy="325" rx="235" ry="123"/>
+<line data-edge="sujets--objectifs" x1="600" y1="65" x2="600" y2="325" stroke="#103c64" stroke-width="2.8"/>
+<line data-edge="objectifs--educateurs" x1="600" y1="325" x2="600" y2="585" stroke="#103c64" stroke-width="2.8"/>
+<line data-edge="sujets--temps" x1="600" y1="65" x2="475" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--temps" x1="600" y1="325" x2="475" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--temps" x1="600" y1="585" x2="475" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--evaluation" x1="600" y1="65" x2="725" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--evaluation" x1="600" y1="325" x2="725" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--evaluation" x1="600" y1="585" x2="725" y2="221" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--contenu" x1="600" y1="65" x2="835" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--contenu" x1="600" y1="325" x2="835" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--contenu" x1="600" y1="585" x2="835" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--moyens" x1="600" y1="65" x2="725" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--moyens" x1="600" y1="325" x2="725" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--moyens" x1="600" y1="585" x2="725" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--espace" x1="600" y1="65" x2="475" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--espace" x1="600" y1="325" x2="475" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--espace" x1="600" y1="585" x2="475" y2="429" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--code" x1="600" y1="65" x2="365" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--code" x1="600" y1="325" x2="365" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--code" x1="600" y1="585" x2="365" y2="325" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="sujets--responsabilite" x1="600" y1="65" x2="398" y2="263" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="objectifs--responsabilite" x1="600" y1="325" x2="398" y2="263" stroke="#8c9eac" stroke-width="1.7"/>
+<line data-edge="educateurs--responsabilite" x1="600" y1="585" x2="398" y2="263" stroke="#8c9eac" stroke-width="1.7"/>
+</g>
+<a href="carte-intervention.html#comp-sujets" data-component="sujets" data-group="axe" data-emphasized="false"><title>Sujet(s) ou référents</title>
+<circle cx="600" cy="65" r="25" fill="white" stroke="#103c64" stroke-width="2"/>
+<text x="650" y="52" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="650" dy="0">Sujet(s)</tspan>
+<tspan x="650" dy="30">ou référents</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-objectifs" data-component="objectifs" data-group="axe" data-emphasized="false"><title>Objectifs</title>
+<ellipse cx="600" cy="325" rx="70" ry="43" fill="white" stroke="#103c64" stroke-width="2"/>
+<text x="600" y="333" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="600" dy="0">Objectifs</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-educateurs" data-component="educateurs" data-group="axe" data-emphasized="false"><title>Agents d’éducation</title>
+<circle cx="600" cy="585" r="25" fill="white" stroke="#103c64" stroke-width="2"/>
+<text x="650" y="579" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="650" dy="0">Agents</tspan>
+<tspan x="650" dy="30">d’éducation</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-temps" data-component="temps" data-group="satellites" data-emphasized="false"><title>Temps</title>
+<circle cx="475" cy="221" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="433" y="188" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="433" dy="0">Temps</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-evaluation" data-component="evaluation" data-group="satellites" data-emphasized="false"><title>Système d’évaluation et de reconnaissance</title>
+<circle cx="725" cy="221" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="790" y="165" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="790" dy="0">Système d’évaluation</tspan>
+<tspan x="790" dy="30">et de reconnaissance</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-contenu" data-component="contenu" data-group="satellites" data-emphasized="false"><title>Contenu ou programme</title>
+<circle cx="835" cy="325" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="885" y="318" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="885" dy="0">Contenu ou</tspan>
+<tspan x="885" dy="30">programme</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-moyens" data-component="moyens" data-group="satellites" data-emphasized="false"><title>Moyens de mise en interaction ou méthodes didactiques</title>
+<circle cx="725" cy="429" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="790" y="446" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="790" dy="0">Moyens de mise en</tspan>
+<tspan x="790" dy="30">interaction ou méthodes</tspan>
+<tspan x="790" dy="30">didactiques</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-espace" data-component="espace" data-group="satellites" data-emphasized="false"><title>Espace</title>
+<circle cx="475" cy="429" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="433" y="475" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="433" dy="0">Espace</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-code" data-component="code" data-group="satellites" data-emphasized="false"><title>Code et procédures</title>
+<circle cx="365" cy="325" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="285" y="333" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="285" dy="0">Code et</tspan>
+<tspan x="285" dy="30">procédures</tspan>
+</text></a>
+<a href="carte-intervention.html#comp-responsabilite" data-component="responsabilite" data-group="satellites" data-emphasized="false"><title>Système de responsabilité</title>
+<circle cx="398" cy="263" r="19" fill="#e9eef2" stroke="#103c64" stroke-width="2"/>
+<text x="285" y="244" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#103c64">
+<tspan x="285" dy="0">Système de</tspan>
+<tspan x="285" dy="30">responsabilité</tspan>
+</text></a>
+<g data-agent-roles="true" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#103c64"><path d="M805 585L830 560M805 585L830 615" fill="none" stroke="#103c64" stroke-width="2"/><text x="843" y="566">Référents</text><text x="843" y="621">Éducateurs professionnels</text></g>
+</svg>

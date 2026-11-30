@@ -250,6 +250,7 @@ ouvrirExemple();
 let fluppyClosed=[];
 window.addEventListener('beforeprint',()=>{fluppyClosed=[...document.querySelectorAll('details')].filter(d=>!d.open);fluppyClosed.forEach(d=>d.open=true);});
 window.addEventListener('afterprint',()=>{fluppyClosed.forEach(d=>d.open=false);fluppyClosed=[];});
+if(new URLSearchParams(location.search).get('print')==='1'){window.addEventListener('load',()=>{if(!document.body.classList.contains('locked'))setTimeout(()=>window.print(),250);});}
 </script><script>
 for (const figure of document.querySelectorAll('.repere')) {
   figure.addEventListener('click', event => {

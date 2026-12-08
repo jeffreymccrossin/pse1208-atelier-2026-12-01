@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>PSE 1208 · Réviser les notions du cours</title>
+<style id="auth-style">
+#auth-gate{position:fixed;inset:0;z-index:9999;background:#f8f6ef;display:flex;align-items:center;justify-content:center;padding:20px;font:17px/1.5 system-ui;color:#193d40}
+#auth-gate form{background:white;border:1px solid #b6c7bf;border-top:4px solid #184e56;border-radius:10px;padding:28px 30px;max-width:400px;width:100%;box-shadow:0 8px 24px rgba(16,60,66,.1)}
+#auth-gate h2{margin:0 0 8px;font:1.4rem Georgia;color:#184e56}
+#auth-gate p{margin:0 0 14px;font-size:.94rem;color:#4b6767}
+#auth-gate input{width:100%;padding:10px 12px;border:1px solid #8ca9a1;border-radius:6px;font:16px system-ui;margin-bottom:10px}
+#auth-gate button{width:100%;padding:10px 14px;background:#184e56;color:white;border:0;border-radius:6px;font:600 16px system-ui;cursor:pointer}
+#auth-gate button:hover{background:#123d44}
+#auth-err{color:#a6342a;font-size:.88rem;margin:8px 0 0;min-height:1.2em}
+body.locked{overflow:hidden}
+</style>
+<script>
+(function(){
+  const K='pse1208_auth_v1',H='adc546d7bec3e889a6864ffeadd69b0e85410e2cdacb748a0922370506e2a150';
+  if(sessionStorage.getItem(K)===H)return;
+  document.addEventListener('DOMContentLoaded',()=>{
+    if(sessionStorage.getItem(K)===H)return;
+    document.body.classList.add('locked');
+    const g=document.createElement('div');
+    g.id='auth-gate';
+    g.innerHTML='<form><h2>Accès étudiant</h2><p>Entrez le mot de passe du cours <i>Introduction à la psychoéducation</i> pour accéder à la page de révision.</p><input type="password" autocomplete="off" placeholder="Mot de passe" aria-label="Mot de passe" required autofocus><button type="submit">Accéder</button><div id="auth-err" role="alert"></div></form>';
+    document.body.prepend(g);
+    g.querySelector('form').addEventListener('submit',async e=>{
+      e.preventDefault();
+      const v=g.querySelector('input').value.trim().toLowerCase();
+      const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
+      const hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+      if(hex===H){sessionStorage.setItem(K,H);g.remove();document.body.classList.remove('locked')}
+      else{g.querySelector('#auth-err').textContent='Mot de passe incorrect. Veuillez réessayer.';g.querySelector('input').select()}
+    });
+  });
+})();
+</script>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0 auto;max-width:960px;padding:clamp(1rem,4vw,3rem);background:#f8f6ef;color:#193d40;font:17px/1.6 system-ui,sans-serif}h1,h2,h3{font-family:Georgia,serif;color:#184e56;line-height:1.2}h1{font-size:clamp(2rem,6vw,3.25rem);margin:.25em 0}h2{font-size:1.58rem;margin-top:1.6em}h3{font-size:1.22rem;margin:.2em 0 .5em}a{color:#125660;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #176a76;outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:.45rem .9rem;margin:1rem 0}nav a{padding:.25rem .5rem;background:#edf4ef;border:1px solid #c4d6cf;border-radius:.3rem}header,footer{border-bottom:1px solid #c6d4cd;padding-bottom:1rem}footer{border-bottom:0;border-top:1px solid #c6d4cd;margin-top:2rem;padding-top:1rem;font-size:.9rem}small,.muted{color:#406363}.card{background:white;border:1px solid #c6d4cd;border-radius:.55rem;padding:1rem 1.2rem;margin:.85rem 0}.method{border-left:4px solid #28717a;background:#eef5f1}summary{cursor:pointer;color:#125660;font-weight:650}details{margin-top:.7rem}ol,ul{padding-left:1.4rem}li+li{margin-top:.4rem}p{margin:.55rem 0}.reading{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:.75rem}.reading .card{margin:0}
+</style>
+</head><body>
+<header>
+<small>PSE 1208 · Introduction à la psychoéducation</small>
+<h1>Réviser les notions du cours</h1>
+<p>Pour chaque notion, essayez de la nommer de mémoire, de la reconnaître dans un exemple et d’expliquer votre réponse en une ou deux phrases.</p>
+<nav aria-label="Dans cette page"><a href="#rappel">Se rappeler</a><a href="#ecrire">Écrire une réponse courte</a><a href="#lectures">Savoir où chercher</a></nav>
+<nav aria-label="Autres outils de révision"><a href="carte-intervention.html">Carte de l’intervention</a><a href="pratique-concepts.html">Espace de pratique</a><a href="exemple-fluppy.html">Exemple Fluppy</a></nav>
+</header>
+<main>
+<section id="rappel"><h2>1. Se rappeler sans choix de réponse</h2>
+<p>Prenez une minute pour écrire avant d’ouvrir le support. Vérifiez ensuite votre réponse et reprenez ce qui vous a échappé.</p>
+<ul>
+<li><strong>Résilience :</strong> reconstruisez le cadre général d’Ungar de mémoire. Pour chaque élément, donnez un exemple. Vérifiez sur la <a href="carte-intervention.html">carte de l’intervention</a>, à « Résilience et modèle Double ABCX ».</li>
+<li><strong>Le temps :</strong> expliquez en quoi l’horaire d’une activité, la répétition d’interactions pendant plusieurs mois et l’évolution des demandes après une transition familiale renvoient à des façons différentes de penser le temps. Revenez aux schémas et aux diapos.</li>
+<li><strong>Bien-être au travail :</strong> notez les besoins psychologiques dont vous vous souvenez, puis vérifiez à la diapo « Les besoins des ISD-TGC » de Claudiane Coutu Arbour. Illustrez une notion avec un exemple de milieu de travail.</li>
+<li><strong>Démarche scientifique :</strong> expliquez dans vos mots ce qui distingue une hypothèse, une prédiction et une mesure prise au départ. Vérifiez à la diapo 11 de « Science, recherche et éthique ».</li>
+</ul></section>
+<section id="ecrire"><h2>2. Écrire une réponse courte</h2>
+<div class="card method"><p><strong>Nommez la notion, relevez un indice et faites le lien.</strong> Si on vous demande seulement de nommer, le terme suffit. Si on vous demande d’expliquer, dites ce que l’indice vous permet de comprendre.</p><p>Écrivez votre réponse avant de déplier l’exemple. Des formulations différentes peuvent être aussi claires.</p></div>
+<article class="card"><h3>Un jeu de cartes</h3><p>Lou connaît les règles et joue facilement à deux. À six, les tours vont vite, Lou perd le fil et se retire. Lors d’une autre partie, le groupe fait circuler un jeton pour indiquer à qui c’est le tour. Lou suit le jeu jusqu’à la fin.</p><p><strong>Relevez un indice du PAD et un élément du PEX. Quelle composante de la structure d’ensemble le jeton illustre-t-il?</strong></p><details><summary>Voir une réponse possible</summary><p>Lou sait jouer à deux (PAD); le rythme des tours à six est une exigence du jeu (PEX). Le jeton relève des moyens de mise en interaction : il montre à qui c’est le tour.</p></details></article>
+<article class="card"><h3>Une décision qui change une routine</h3><p>La municipalité change l’horaire des autobus. Un parent rentre plus tard et l’enfant soupe maintenant chez sa grand-mère.</p><p><strong>Comment une décision prise dans un milieu que l’enfant ne fréquente pas change-t-elle son quotidien?</strong></p><details><summary>Voir une réponse possible</summary><p>Le nouvel horaire retarde le retour du parent, ce qui change le lieu du souper de l’enfant. C’est une influence indirecte de l’exosystème.</p></details></article>
+<article class="card"><h3>Une question qui ouvre la discussion</h3><p>Vous rencontrez un jeune pour parler de ce qui compte dans son quotidien.</p><p><strong>En vous inspirant du mot « Plaisir » de CanChild, écrivez une question que vous pourriez lui poser.</strong></p><details><summary>Voir une réponse possible</summary><p>« Qu’est-ce que tu aimes faire quand tu as du temps pour toi? » La question invite le jeune à nommer une activité qu’il apprécie.</p></details></article>
+<article class="card"><h3>Un changement observé à la bibliothèque</h3><p>Après l’ouverture d’un coin calme à la bibliothèque, les demandes d’aide diminuent.</p><p><strong>Donnez une autre explication possible et indiquez une information qui aiderait à la vérifier.</strong></p><details><summary>Voir une réponse possible</summary><p>Il y a peut-être eu moins de visites. Le nombre de visites et de demandes avant et après l’ouverture permettrait de comparer les demandes par visite.</p></details></article>
+</section>
+<section id="lectures"><h2>3. Savoir où chercher</h2><p>Commencez par un exercice. Si vous hésitez, revenez au passage qui explique la notion, puis répondez de nouveau sans regarder.</p>
+<div class="reading">
+<article class="card"><h3>Structure d’ensemble et adaptation</h3><p><strong>Renou, chap. 6, p. 165–184.</strong> Partez du schéma et distinguez deux composantes dans une activité. Pour le PAD, le PEX et le défi, reprenez les capsules 23 et 24.</p></article>
+<article class="card"><h3>Développement dans son contexte</h3><p><strong>Coutu et Dubeau, chap. 15, sections 3.1 et 3.2.</strong> Cherchez ce qui caractérise un processus proximal et comment les interactions évoluent dans le temps.</p></article>
+<article class="card"><h3>Approches et familles</h3><p><strong>Lanovaz, chap. 10, sections 3.1 et 3.2.</strong> Distinguez ce qui précède un comportement, ce qui est observable et ce qui suit. Pour les familles, reprenez les diapos sur les transitions, la résilience et les mots préférés ainsi que les exemples présentés en cours.</p></article>
+<article class="card"><h3>Recherche et éthique</h3><p><strong>Besnard et coll. (2009), avec le guide de lecture.</strong> Pour un résultat, expliquez qui a été comparé, ce qui a été mesuré et ce qui reste incertain. Pour le consentement et le refus de participer, revenez aux diapos « Science, recherche et éthique ».</p></article>
+</div></section>
+</main><footer>Cette page complète les diapos, les lectures et les présentations des personnes invitées. Elle ne les remplace pas.</footer></body></html>
